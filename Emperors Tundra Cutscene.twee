@@ -1,0 +1,242 @@
+:: StoryTitle
+Emperors Tundra Cutscene
+
+
+:: StoryData
+{
+  "ifid": "d42e5ccc-5250-43b9-8b5e-7715cbb406e7",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "start": "Introduction",
+  "zoom": 0.6
+}
+
+
+:: Interuption {"position":"325,900","size":"100,100"}
+<span class="textbox">Oh no! Something just happened!</span>
+
+<span class="bottom-left">[[I have to go->TV Intro]]</span>
+
+
+:: Introduction {"position":"325,400","size":"100,100"}
+<<set $bg = "interview">>
+<<set $prevScene = $scene>>
+<<set $scene = "hide">>
+
+<span class="textbox">Hello and welcome to our interview with the creator of the Truman show. How are you doing today?</span>
+
+<span class="bottom-left">[[Good->Question 1]]</span>
+
+<span class="bottom-right">[[Busy, but we'll get through it ->Question 1]]</span>
+
+
+:: Question 1 {"position":"325,525","size":"100,100"}
+<span class="textbox">The Truman Show is a world wide phenomenon, with fans from around the globe. Did you ever expect it to get this big?</span>
+
+<span class="bottom-left">[[Yes, when I came up with the idea of having a main actor who has no idea he is in a show, I knew it would be a huge success. ->Question 2]]</span>
+
+<span class="bottom-right">*This is the rating meter. Make entertaining scenarios to keep the audience happy.*</span>
+
+
+:: Question 2 {"position":"325,650","size":"100,100"}
+<span class="textbox">How do you keep this show running 24 hours a day, 365 days a year?</span>
+
+<span class="bottom-left">[[Well, having sponsorships placed around the world help us out a lot and make it so we don't have to run commercials. ->Question 3]]</span>
+
+<span class="bottom-right">*This is the funding meter. Raise this by keeping sponsors happy.*</span>
+
+
+:: Question 3 {"position":"325,775","size":"100,100"}
+<span class="textbox">Have you ever had any concerns about having a person be trapped in a TV show set, not knowing what the rest of reality is like?</span>
+
+<span class="bottom-left">[[No, of course not. He is living a life most of us would die for. ->Interuption]]</span>
+
+<span class="bottom-right">[[*No Comment* ->Interuption]]</span>
+
+
+:: StoryInterface {"position":"400,200","size":"100,100"}
+<div id="game-container">
+  <div id="passages"></div>
+</div>
+
+
+:: StoryScript [script]
+
+/* ===== SCALE SYSTEM ===== */
+function scaleGame() {
+    const baseWidth = 320;
+    const baseHeight = 160;
+
+    const scale = Math.min(
+        window.innerWidth / baseWidth,
+        window.innerHeight / baseHeight
+    );
+
+    const game = document.getElementById("game-container");
+    if (!game) return;
+
+    game.style.transform = `scale(${scale})`;
+    game.style.left = `${(window.innerWidth - baseWidth * scale) / 2}px`;
+    game.style.top = `${(window.innerHeight - baseHeight * scale) / 2}px`;
+}
+
+window.addEventListener("resize", scaleGame);
+window.addEventListener("load", scaleGame);
+
+
+/* ===== BACKGROUND PLACEHOLDERS ===== */
+const backgrounds = {
+    cabin: "",
+    livingRoom: "",
+    villageSquare1: "",
+    villageSquare2: "",
+  	frozenLake1: "",
+  	frozenLake2: ""
+};
+
+$(document).on(':passagerender', function () {
+    const bg = State.variables.bg || "default";
+    const game = document.getElementById("game-container");
+
+    if (!game) return;
+
+    game.style.backgroundImage = backgrounds[bg]
+        ? `url('${backgrounds[bg]}')`
+        : "none";
+});
+
+// ===== CHARACTER SPRITES =====
+const characterSprites = {
+    protagonist: {
+        forward: "character_forward.png",
+        turned: "character_turned.png",
+        walking: "character_walking.png"
+    },
+
+    companion: {
+        forward: "companion_forward.png",
+        turned: "companion_turned.png"
+    }
+};
+
+// ===== CHARACTER POSITIONS =====
+const characterPositions = {
+    bedroom: {
+        protagonist: { bottom: 10, left: 60, scale: 1 },
+        companion: { bottom: 10, right: 60, scale: 1 }
+    },
+
+    kitchen: {
+        protagonist: { bottom: 10, left: 30, scale: 0.9 },
+        companion: { bottom: 10, right: 30, scale: 0.9 }
+    }
+};
+
+// ===== MULTIPLE CHARACTER SPRITES =====
+$(document).on(':storyready', function () {
+    const game = document.getElementById("game-container");
+
+    if (!document.getElementById("character-sprites")) {
+        game.insertAdjacentHTML(
+            "beforeend",
+            '<div id="character-sprites"></div>'
+        );
+    }
+});
+
+$(document).on(':passagedisplay', function () {
+
+    const scene = State.variables.scene;
+    const views = State.variables.characterViews || {};
+
+    const container = document.getElementById("character-sprites");
+    if (!container) return;
+
+    container.innerHTML = "";
+
+    const positions = characterPositions[scene] || {};
+
+    Object.entries(positions).forEach(([character, pos]) => {
+
+        const view = views[character] || "forward";
+        const src = characterSprites[character]?.[view];
+
+        if (!src) return;
+
+        const sprite = document.createElement("img");
+
+        sprite.src = src;
+        sprite.style.position = "absolute";
+        sprite.style.height = "auto";
+        sprite.style.width = "auto";
+        sprite.style.maxWidth = "none";
+        sprite.style.maxHeight = "none";
+
+        sprite.style.bottom = `${pos.bottom ?? 0}px`;
+
+        if (pos.left !== undefined)
+            sprite.style.left = `${pos.left}px`;
+
+        if (pos.right !== undefined)
+            sprite.style.right = `${pos.right}px`;
+
+        sprite.style.transform = `scale(${pos.scale ?? 1})`;
+        sprite.style.transformOrigin = "bottom center";
+
+        container.appendChild(sprite);
+    });
+});
+
+
+
+/* ===== INITIALIZE GAME ===== */
+$(document).on(':storyready', function () {
+    const game = document.getElementById("game-container");
+
+    if (!game) return;
+
+    game.style.width = "320px";
+    game.style.height = "160px";
+});
+
+
+:: StoryStylesheet [stylesheet]
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+#game-container {
+    width: 320px;
+    height: 160px;
+
+    position: absolute;
+    transform-origin: top left;
+
+    background-color: black;
+    background-size: 320px 160px;
+    background-repeat: no-repeat;
+}
+
+/* Keep textbox inside the GBA canvas */
+#game-container .passage {
+    position: absolute;
+    box-sizing: border-box;
+    width: 100%;
+    bottom: 0;
+}
+
+#character-sprites {
+    position: absolute;
+    inset: 0;
+    width: 320px;
+    height: 160px;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+#character-sprites img {
+    position: absolute;
+}
