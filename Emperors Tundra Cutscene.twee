@@ -29,6 +29,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-center">
     <div class="sprite sprite-medium waddles"></div>
 </div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite-sled"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -123,6 +126,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-middlecenterright">
     <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite-sled"></div>
 </div>
 
 <<if $topText>>
@@ -291,6 +297,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-upperright">
     <div class="sprite sprite-medium villager2"></div>
 </div>
+<div class="scene-sprite sprite-heldupperleft">
+    <div class="sprite-sword"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -334,6 +343,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-right">
     <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+<div class="scene-sprite sprite-heldright">
+    <div class="sprite-sword sprite-flopped"></div>
 </div>
 
 <<if $topText>>
@@ -388,6 +400,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-upperright">
     <div class="sprite sprite-medium villager2"></div>
 </div>
+<div class="scene-sprite sprite-heldmiddlecenterleft">
+    <div class="sprite-sword sprite-flopped"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -426,6 +441,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-right">
     <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+<div class="scene-sprite sprite-heldcenterright">
+    <div class="sprite-sword sprite-flopped"></div>
 </div>
 
 <<if $topText>>
@@ -565,6 +583,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-right">
     <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+<div class="scene-sprite sprite-heldright">
+    <div class="sprite-sword sprite-flopped"></div>
 </div>
 
 <<if $topText>>
@@ -823,6 +844,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-center">
     <div class="sprite sprite-medium waddles"></div>
 </div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite-sled"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -863,6 +887,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-right">
     <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+<div class="scene-sprite sprite-heldcenterright">
+    <div class="sprite-sword sprite-flopped"></div>
 </div>
 
 <<if $topText>>
@@ -1017,8 +1044,8 @@ Emperors Tundra Cutscene
 
 <<set $clickAdvance = true>>
 <<set $topText = "Pippen waddles up to Picasso.">>
-<<set $leftText = "I volunteer to take this quest.">>
-<<set $rightText = "Good son, now make sure you have a way to protect yourself. There are also many ancient maps that will help you take on the trecherous journey.">>
+<<set $leftText = "Good son, now make sure you have a way to protect yourself. There are also many ancient maps that will help you take on the trecherous journey.">>
+<<set $rightText = "I volunteer to take this quest.">>
 
 <div class="scene-sprite sprite-centerright">
     <div class="sprite sprite-medium pippen"></div>
@@ -1044,14 +1071,14 @@ Emperors Tundra Cutscene
 
 <<if $leftText>>
 <div class="gba-box gba-left">
-    <span class="gba-name">Pippen</span>
+    <span class="gba-name">Picasso</span>
     <<print $leftText>>
 </div>
 <</if>>
 
 <<if $rightText>>
 <div class="gba-box gba-right">
-    <span class="gba-name">Picasso</span>
+    <span class="gba-name">Pippen</span>
     <<print $rightText>>
 </div>
 <</if>>
@@ -1329,8 +1356,8 @@ Emperors Tundra Cutscene
 
 <<set $clickAdvance = true>>
 <<set $topText = "Pippen stops staring at the lake. He looks back at Flip.">>
-<<set $leftText = "I don't think he's lying. I have to do something.">>
-<<set $rightText = "">>
+<<set $leftText = "">>
+<<set $rightText = "I don't think he's lying. I have to do something.">>
 
 <div class="scene-sprite sprite-middleright">
     <div class="sprite sprite-medium pippen"></div>
@@ -1356,14 +1383,14 @@ Emperors Tundra Cutscene
 
 <<if $leftText>>
 <div class="gba-box gba-left">
-    <span class="gba-name">Pippen</span>
+    <span class="gba-name">Picasso</span>
     <<print $leftText>>
 </div>
 <</if>>
 
 <<if $rightText>>
 <div class="gba-box gba-right">
-    <span class="gba-name">Picasso</span>
+    <span class="gba-name">Pippen</span>
     <<print $rightText>>
 </div>
 <</if>>
@@ -1399,6 +1426,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-upperright">
     <div class="sprite sprite-medium villager2"></div>
+</div>
+<div class="scene-sprite sprite-heldupperleft">
+    <div class="sprite-sword"></div>
 </div>
 
 <<if $topText>>
@@ -1488,6 +1518,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-middlecenterright">
     <div class="sprite sprite-medium waddles"></div>
 </div>
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite-sled"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -1528,6 +1561,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-right">
     <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+<div class="scene-sprite sprite-heldright">
+    <div class="sprite-sword sprite-flopped"></div>
 </div>
 
 <<if $topText>>
@@ -1615,6 +1651,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-center">
     <div class="sprite sprite-medium waddles"></div>
 </div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite-sled"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -1668,6 +1707,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-upperright">
     <div class="sprite sprite-medium villager2"></div>
 </div>
+<div class="scene-sprite sprite-heldupperleft">
+    <div class="sprite-sword"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -1708,6 +1750,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-right">
     <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+<div class="scene-sprite sprite-heldright">
+    <div class="sprite-sword sprite-flopped"></div>
 </div>
 
 <<if $topText>>
@@ -1781,6 +1826,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-center">
     <div class="sprite sprite-medium waddles"></div>
 </div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite-sled"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -1821,6 +1869,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-right">
     <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+<div class="scene-sprite sprite-heldcenterright">
+    <div class="sprite-sword sprite-flopped"></div>
 </div>
 
 <<if $topText>>
@@ -1961,6 +2012,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-upperright">
     <div class="sprite sprite-medium villager2"></div>
 </div>
+<div class="scene-sprite sprite-heldupperleft">
+    <div class="sprite-sword"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -2094,6 +2148,9 @@ Emperors Tundra Cutscene
 <div class="scene-sprite sprite-center">
     <div class="sprite sprite-medium waddles"></div>
 </div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite-sled"></div>
+</div>
 
 <<if $topText>>
 <div class="gba-box gba-top">
@@ -2134,6 +2191,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-right">
     <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+<div class="scene-sprite sprite-heldright">
+    <div class="sprite-sword sprite-flopped"></div>
 </div>
 
 <<if $topText>>
@@ -2303,8 +2363,8 @@ Emperors Tundra Cutscene
 
 <<set $clickAdvance = true>>
 <<set $topText = "Pippen waddles up to Picasso.">>
-<<set $leftText = "I volunteer to take this quest.">>
-<<set $rightText = "">>
+<<set $leftText = "">>
+<<set $rightText = "I volunteer to take this quest.">>
 
 <div class="scene-sprite sprite-centerright">
     <div class="sprite sprite-medium pippen"></div>
@@ -2330,14 +2390,14 @@ Emperors Tundra Cutscene
 
 <<if $leftText>>
 <div class="gba-box gba-left">
-    <span class="gba-name">Pippen</span>
+    <span class="gba-name">Picasso</span>
     <<print $leftText>>
 </div>
 <</if>>
 
 <<if $rightText>>
 <div class="gba-box gba-right">
-    <span class="gba-name">Picasso</span>
+    <span class="gba-name">Pippen</span>
     <<print $rightText>>
 </div>
 <</if>>
@@ -2484,6 +2544,9 @@ Emperors Tundra Cutscene
 </div>
 <div class="scene-sprite sprite-center">
     <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite-sled"></div>
 </div>
 
 <<if $topText>>
@@ -2952,4 +3015,38 @@ html, body {
 
 .sprite-flipped {
     transform: scaleX(-1);
+}
+
+.sprite-flopped {
+    transform: scaleY(-1);
+}
+
+.sprite-sword {
+    width: 16px;
+    height: 32px;
+    background-image: url("https://jmdietz12.github.io/emperors-tundra-cutscene/images/sword.png");
+}
+
+.sprite-sled {
+    width: 32px;
+    height: 16px;
+    background-image: url("https://jmdietz12.github.io/emperors-tundra-cutscene/images/sled.png");
+}
+
+.sprite-heldright {
+    right: 50px;
+    bottom: -20px;
+}
+.sprite-heldcenterright {
+    right: 90px;
+    bottom: -20px;
+}
+.sprite-heldupperleft {
+    left: 49px;
+    bottom: 15px;
+}
+
+.sprite-heldmiddlecenterleft {
+    left: 72px;
+    bottom: 9px;
 }
