@@ -12,191 +12,2658 @@ Emperors Tundra Cutscene
 }
 
 
-:: Interuption {"position":"325,900","size":"100,100"}
-<span class="textbox">Oh no! Something just happened!</span>
+:: Caught {"position":"900,1025","size":"100,100"}
+<<set $bg = "frozenLake1">>
 
-<span class="bottom-left">[[I have to go->TV Intro]]</span>
+<<set $clickAdvance = true>>
+<<set $topText = "Suddenly, the line goes taught in Pippen's dad's hand.">>
+<<set $leftText = "Ooh. I think I caught something!">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium dad1 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Distracted]]
+<<set $nextPassage = "Distracted">>
+
+
+:: Crowd {"position":"1300,900","size":"100,100"}
+<<set $bg = "villageSquare2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "The crowd cheers.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium slippy"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium penny"></div>
+</div>
+<div class="scene-sprite sprite-centerleft">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterleft">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterright">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Penny]]
+<<set $nextPassage = "Penny">>
+
+
+:: Distracted {"position":"900,1150","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "As he is pulling, Pippen looks at his dad. Pippen's sled slides away and proceeds to plop into the water. Pippen turns his head and notices this, and starts waddling towards the water. Pippen's dad does not notice this as he is distracted.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium dad1 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Water]]
+<<set $nextPassage = "Water">>
+
+
+:: Dive {"position":"1100,525","size":"100,100"}
+<<set $bg = "frozenLake2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "They are in an intense tangle. The leopard seal dives into the dark depths.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Icicle]]
+<<set $nextPassage = "Icicle">>
+
+
+:: Door {"position":"325,650","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "The door opens. Wooooosh. The snowy air blows through the door, thrusting it open.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large penny"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Penny</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Pippen]]
+<<set $nextPassage = "Pippen">>
+
+
+
+:: Doubt {"position":"700,1400","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "The crowd starts talking amongst themselves. It sounds as if there is some hesitation between the penguins.">>
+<<set $leftText = "There is no way this old chirp is serious right?">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Flip</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[IDK]]
+<<set $nextPassage = "IDK">>
+
+
+:: Embrace {"position":"1300,1650","size":"100,100"}
+<<set $bg = "villageSquare2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Penny and Pippen embrace.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium slippy"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium penny"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterleft">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterright">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Penny</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[End]]
+<<set $nextPassage = "End">>
+
+
+:: Emerge {"position":"1100,900","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Out of the darkness emerges the mysterious penguin. He jumps out of the water in a graceful arc, icicle still in hand, and lands perfectly on his two feet.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium dad1 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Scoop]]
+<<set $nextPassage = "Scoop">>
+
+
+:: End {"position":"1300,1775","size":"100,100"}
+<<set $bg = "villageSquare2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen turns back to the crowd.. It is time to go save the village!">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium slippy"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium penny"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterleft">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterright">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Penny</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+
+
+:: Eyes {"position":"1100,1775","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen looks up at Picasso with big eyes.">>
+<<set $leftText = "I will.">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Present]]
+<<set $nextPassage = "Present">>
+
+
+:: Feeling {"position":"1300,1150","size":"100,100"}
+<<set $bg = "villageSquare2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen looks around at all the faces. He stops on the face of Penny. Picasso walks up to her.">>
+<<set $leftText = "I had a feeling you would do something like this.">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium slippy"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium penny"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterleft">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterright">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Penny</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Sword]]
+<<set $nextPassage = "Sword">>
+
+
+:: Flip {"position":"700,650","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Everyone starts congregating and talking. Over waddles Flip.">>
+<<set $leftText = "Man, I didn't even know that the volcano was active.">>
+<<set $rightText = "It hasn't ever done this in my life time.">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Flip</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Picasso]]
+<<set $nextPassage = "Picasso">>
+
+
+:: Glad {"position":"1100,1150","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen's dad rushes over to Pippen.">>
+<<set $leftText = "Oh my, I'm so glad you are alright!">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Thanks]]
+<<set $nextPassage = "Thanks">>
+
+
+:: IDK {"position":"700,1525","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "The crowd starts talking amongst themselves. It sounds as if there is some hesitation between the penguins.">>
+<<set $leftText = "There is no way this old chirp is serious right?">>
+<<set $rightText = "I don't know...">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Flip</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Transition]]
+<<set $nextPassage = "Transition">>
+
+
+:: Icicle {"position":"1100,650","size":"100,100"}
+<<set $bg = "frozenLake2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "The penguin looks at an icicle hanging under the sheet of ice, breaks it off, and then dives after the seal.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Silence]]
+<<set $nextPassage = "Silence">>
 
 
 :: Introduction {"position":"325,400","size":"100,100"}
-<<set $bg = "interview">>
-<<set $prevScene = $scene>>
-<<set $scene = "hide">>
+<<set $bg = "cabin">>
 
-<span class="textbox">Hello and welcome to our interview with the creator of the Truman show. How are you doing today?</span>
+<<set $clickAdvance = true>>
+<<set $topText = "You are in a log cabin. There is a fireplace going in the background. Everything is is hand crafted. There is a pan over a wooden oven cooking a large fish. Outside the window, snowflakes are falling down slowly. There is an air of peace.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
 
-<span class="bottom-left">[[Good->Question 1]]</span>
-
-<span class="bottom-right">[[Busy, but we'll get through it ->Question 1]]</span>
-
-
-:: Question 1 {"position":"325,525","size":"100,100"}
-<span class="textbox">The Truman Show is a world wide phenomenon, with fans from around the globe. Did you ever expect it to get this big?</span>
-
-<span class="bottom-left">[[Yes, when I came up with the idea of having a main actor who has no idea he is in a show, I knew it would be a huge success. ->Question 2]]</span>
-
-<span class="bottom-right">*This is the rating meter. Make entertaining scenarios to keep the audience happy.*</span>
-
-
-:: Question 2 {"position":"325,650","size":"100,100"}
-<span class="textbox">How do you keep this show running 24 hours a day, 365 days a year?</span>
-
-<span class="bottom-left">[[Well, having sponsorships placed around the world help us out a lot and make it so we don't have to run commercials. ->Question 3]]</span>
-
-<span class="bottom-right">*This is the funding meter. Raise this by keeping sponsors happy.*</span>
-
-
-:: Question 3 {"position":"325,775","size":"100,100"}
-<span class="textbox">Have you ever had any concerns about having a person be trapped in a TV show set, not knowing what the rest of reality is like?</span>
-
-<span class="bottom-left">[[No, of course not. He is living a life most of us would die for. ->Interuption]]</span>
-
-<span class="bottom-right">[[*No Comment* ->Interuption]]</span>
-
-
-:: StoryInterface {"position":"400,200","size":"100,100"}
-<div id="game-container">
-  <div id="passages"></div>
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
 </div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Alex</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Morgan</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Kitchen]]
+<<set $nextPassage = "Kitchen">>
+
+
+
+:: Jaw {"position":"900,1525","size":"100,100"}
+<<set $bg = "frozenLake3">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "The leopard seal starts to swim faster. It's jaw starts to open wide.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Mystery]]
+<<set $nextPassage = "Mystery">>
+
+
+:: Kiss {"position":"325,900","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen waddles over to Penny, giving her a kiss on the cheek with his beak. He then goes over to the pot, picks up the spoon, and takes a sip.">>
+<<set $leftText = "">>
+<<set $rightText = "Absolutely scrumptious darling.">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large penny"></div>
+</div>
+<div class="scene-sprite sprite-centerleft">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Penny</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Spoon]]
+<<set $nextPassage = "Spoon">>
+
+
+
+:: Kitchen {"position":"325,525","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Penny waddles into the kitchen. She goes up to a pot with a wooden ladle and stirs it around. She picks up a wooden spoon with her wing, lifts it to her mouth, and tastes it. She nods her head in approval.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large penny"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Penny</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Door]]
+<<set $nextPassage = "Door">>
+
+
+
+:: Lake {"position":"900,400","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Years ago, a young Pippen plays near the lake. In the distance on a wooden pier, sits Pippen's Dad.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium dad1 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Run]]
+<<set $nextPassage = "Run">>
+
+
+:: Little {"position":"1100,1525","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Picasso hands Pippen the icicle.">>
+<<set $leftText = "">>
+<<set $rightText = "Now little one, take this.">>
+
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Someday]]
+<<set $nextPassage = "Someday">>
+
+
+:: Living Room {"position":"500,400","size":"100,100"}
+<<set $bg = "livingRoom">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen waddles into the side room. Two emperor penguin chicks sit on the floor, playing with various wooden toys. On the left sits Waddles and on the right sits Slippy, happily playing.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-large waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-large slippy"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Waddles & Slippy</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[LivingRoom2]]
+<<set $nextPassage = "LivingRoom2">>
+
+
+
+:: LivingRoom2 {"position":"500,525","size":"100,100"}
+<<set $bg = "livingRoom">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen waddles into the side room. Two emperor penguin chicks sit on the floor, playing with various wooden toys. On the left sits Waddles and on the right sits Slippy, happily playing.">>
+<<set $leftText = "All right kids, time for dinner!">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-large waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-large slippy"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Waddles & Slippy</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[LivingRoom3]]
+<<set $nextPassage = "LivingRoom3">>
+
+
+:: LivingRoom3 {"position":"500,650","size":"100,100"}
+<<set $bg = "livingRoom">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen waddles into the side room. Two emperor penguin chicks sit on the floor, playing with various wooden toys. On the left sits Waddles and on the right sits Slippy, happily playing.">>
+<<set $leftText = "All right kids, time for dinner!">>
+<<set $rightText = "Yipee!">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-large waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-large slippy"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Waddles & Slippy</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Table]]
+<<set $nextPassage = "Table">>
+
+
+:: Maps {"position":"1300,775","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen waddles up to Picasso.">>
+<<set $leftText = "I volunteer to take this quest.">>
+<<set $rightText = "Good son, now make sure you have a way to protect yourself. There are also many ancient maps that will help you take on the trecherous journey.">>
+
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Crowd]]
+<<set $nextPassage = "Crowd">>
+
+
+:: Mystery {"position":"1100,400","size":"100,100"}
+<<set $bg = "frozenLake3">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "A mysterious penguin comes out of nowhere and kicks the leopard seal square in the jaw. They both dive beneath the surface as the penguin zips around with great speed.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-large youngpicasso"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Dive]]
+<<set $nextPassage = "Dive">>
+
+
+:: Outside {"position":"700,400","size":"100,100"}
+<<set $bg = "villageSquare2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen walks out the front door of the cabin. Other penguins from the village walk outside as well.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterleft">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterright">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Waddles</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Pan]]
+<<set $nextPassage = "Pan">>
+
+
+
+:: Pan {"position":"700,525","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "A giant volcano is erupting. Lava is running down the side and heading towards the village.">>
+<<set $leftText = "">>
+<<set $rightText = "Holy mackrel.">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Flip]]
+<<set $nextPassage = "Flip">>
+
+
+:: Penny {"position":"1300,1025","size":"100,100"}
+<<set $bg = "villageSquare2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen looks around at all the faces. He stops on the face of Penny. Picasso walks up to her.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium slippy"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium penny"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterleft">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterright">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Feeling]]
+<<set $nextPassage = "Feeling">>
+
+
+:: Picasso {"position":"700,775","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "As the penguins keep talking, Picasso slowly waddles out of the crowd and towards the fountain. There is a look of wisdom about him.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Flip</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Quiet]]
+<<set $nextPassage = "Quiet">>
+
+
+:: Pippen {"position":"325,775","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "In waddles Pippen, wearing a nice top hat and bow tie. He pushes the door shut behind him. He hangs up his hat on the coat rack.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large penny"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Penny</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Kiss]]
+<<set $nextPassage = "Kiss">>
+
+
+
+:: Present {"position":"1300,400","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen stops staring at the lake. He looks back at Flip.">>
+<<set $leftText = "I don't think he's lying. I have to do something.">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Waddles]]
+<<set $nextPassage = "Waddles">>
+
+
+:: Protect {"position":"1300,1400","size":"100,100"}
+<<set $bg = "villageSquare2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "From behind her back, Penny pulls out an icicle, the same icicle that Picasso had given Pippen years ago..">>
+<<set $leftText = "Now go, protect us all.">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium slippy"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium penny"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterleft">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterright">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Penny</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Safe]]
+<<set $nextPassage = "Safe">>
+
+
+:: Quiet {"position":"700,900","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Different penguins start to take notice of Picasso's presence. The crowd noise starts to die down.">>
+<<set $leftText = "*Clears throat*">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Picasso</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Speech]]
+<<set $nextPassage = "Speech">>
+
+
+:: Realization {"position":"900,1400","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen's dad looks over and realizes what is happening.">>
+<<set $leftText = "Pippen!!!">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium dad1 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Jaw]]
+<<set $nextPassage = "Jaw">>
+
+
+:: Reveal {"position":"1100,1400","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "">>
+<<set $leftText = "How can I ever thank you...?">>
+<<set $rightText = "Picasso. Don't worry about thanking me. It is never a bother to help the people of the village. We must all look out for each other.">>
+
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Little]]
+<<set $nextPassage = "Little">>
+
+
+:: Rumble {"position":"500,1300","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Penny rounds up the chicks and heads into the other room. Pippen takes one last look at them before heading outside.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-large penny"></div>
+</div>
+<div class="scene-sprite sprite-centerleft">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-large waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-large slippy"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Waddles</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Outside]]
+<<set $nextPassage = "Outside">>
+
+
+
+:: Run {"position":"900,525","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Years ago, a young Pippen plays near the lake. In the distance on a wooden pier, sits Pippen's Dad.">>
+<<set $leftText = "Now, Pippen, don't go running off. It's not safe so close to the lake.">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium dad1 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Won't]]
+<<set $nextPassage = "Won't">>
+
+
+:: Safe {"position":"1300,1525","size":"100,100"}
+<<set $bg = "villageSquare2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "From behind her back, Penny pulls out an icicle, the same icicle that Picasso had given Pippen years ago..">>
+<<set $leftText = "And please... be safe.">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium slippy"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium penny"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterleft">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterright">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Penny</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Embrace]]
+<<set $nextPassage = "Embrace">>
+
+
+:: Scoop {"position":"1100,1025","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen's dad rushes over to Pippen.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Glad]]
+<<set $nextPassage = "Glad">>
+
+
+:: Silence {"position":"1100,775","size":"100,100"}
+<<set $bg = "frozenLake2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Silence.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Emerge]]
+<<set $nextPassage = "Emerge">>
+
+
+:: Sled {"position":"900,775","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen continues to play with a little wooden sled. He slides it back and forth, progressively farther each time.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium dad1 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Taut]]
+<<set $nextPassage = "Taut">>
+
+
+:: Someday {"position":"1100,1650","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Picasso hands Pippen the icicle.">>
+<<set $leftText = "">>
+<<set $rightText = "Use this to protect your family someday when they may be in grave danger.">>
+
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Eyes]]
+<<set $nextPassage = "Eyes">>
+
+
+:: Speech {"position":"700,1025","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "">>
+<<set $leftText = "Mmmmmm, I have for seen this happening. For once every 1000 moons, the Legendary Walrus awakens from his slumber.">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Picasso</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Tale]]
+<<set $nextPassage = "Tale">>
+
+
+:: Spoon {"position":"325,1025","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen sets the spoon back in the pot.">>
+<<set $leftText = "Now, don't go ruining your meal dear, why don't you go fetch the kids?">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large penny"></div>
+</div>
+<div class="scene-sprite sprite-centerleft">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Penny</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Living Room]]
+<<set $nextPassage = "Living Room">>
+
+
+
+:: Sword {"position":"1300,1275","size":"100,100"}
+<<set $bg = "villageSquare2">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "From behind her back, Penny pulls out an icicle, the same icicle that Picasso had given Pippen years ago..">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium slippy"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium penny"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterleft">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-uppercenterright">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-upperright">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Penny</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Protect]]
+<<set $nextPassage = "Protect">>
+
+
+:: Table {"position":"500,775","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "All three of them waddle into the kitchen. The table is full of delicious fresh food.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large penny"></div>
+</div>
+<div class="scene-sprite sprite-centerleft">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-large waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-large slippy"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Waddles & Slippy</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Together]]
+<<set $nextPassage = "Together">>
+
+
+
+:: Tale {"position":"700,1150","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "">>
+<<set $leftText = "Mmmmmm, I have for seen this happening. For once every 1000 moons, the Legendary Walrus awakens from his slumber.">>
+<<set $rightText = "(Whispering to Pippen) The Legendary Walrus? I thought that was a childhood tale that our parents said to us to get us to behave?">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Picasso</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Flip</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Venture]]
+<<set $nextPassage = "Venture">>
+
+
+:: Taut {"position":"900,900","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Suddenly, the line goes taught in Pippen's dad's hand.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium dad1 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Caught]]
+<<set $nextPassage = "Caught">>
+
+
+:: Thanks {"position":"1100,1275","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "">>
+<<set $leftText = "How can I ever thank you...?">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-medium youngpicasso"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Reveal]]
+<<set $nextPassage = "Reveal">>
+
+
+:: Together {"position":"500,900","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "As they start heading towards the table, the whole house starts to shake violently. Objects start to fall off of shelves.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large penny"></div>
+</div>
+<div class="scene-sprite sprite-centerleft">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-large waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-large slippy"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Waddles & Slippy</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[What]]
+<<set $nextPassage = "What">>
+
+
+
+:: Transition {"position":"700,1650","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen stairs off into the distance towards the lake, as if reminiscing on something.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Flip</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Lake]]
+<<set $nextPassage = "Lake">>
+
+
+:: Venture {"position":"700,1275","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "">>
+<<set $leftText = "The only way to save our town is to have a brave soul venture deep into The Legendary Walrus's cave and defeat his perils. But beware, for there are many traps and tricks that await you there.">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-middleright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Picasso</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Doubt]]
+<<set $nextPassage = "Doubt">>
+
+
+:: Volunteer {"position":"1300,650","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen waddles up to Picasso.">>
+<<set $leftText = "I volunteer to take this quest.">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Maps]]
+<<set $nextPassage = "Maps">>
+
+
+:: Waddles {"position":"1300,525","size":"100,100"}
+<<set $bg = "villageSquare1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen waddles up to Picasso.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-medium pippen"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterright">
+    <div class="sprite sprite-medium flip"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium picasso"></div>
+</div>
+<div class="scene-sprite sprite-middlecenterleft">
+    <div class="sprite sprite-medium villager1"></div>
+</div>
+<div class="scene-sprite sprite-middleleft">
+    <div class="sprite sprite-medium villager2"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Picasso</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Volunteer]]
+<<set $nextPassage = "Volunteer">>
+
+
+:: Water {"position":"900,1275","size":"100,100"}
+<<set $bg = "frozenLake3">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Pippen slowly reaches into the water. As he grabs the sled, he notices a leopard seal slowly swimming towards him from underneath the surface. Pippen stands paralyzed in fear.">>
+<<set $leftText = "">>
+<<set $rightText = "">>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Realization]]
+<<set $nextPassage = "Realization">>
+
+
+:: What {"position":"500,1025","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "As they start heading towards the table, the whole house starts to shake violently. Objects start to fall off of shelves.">>
+<<set $leftText = "">>
+<<set $rightText = "Papa, what's happening?!">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large penny"></div>
+</div>
+<div class="scene-sprite sprite-centerleft">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-large waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-large slippy"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Waddles</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Worry]]
+<<set $nextPassage = "Worry">>
+
+
+
+:: Won't {"position":"900,650","size":"100,100"}
+<<set $bg = "frozenLake1">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "Years ago, a young Pippen plays near the lake. In the distance on a wooden pier, sits Pippen's Dad.">>
+<<set $leftText = "Now, Pippen, don't go running off. It's not safe so close to the lake.">>
+<<set $rightText = "I won't Papa!">>
+
+<div class="scene-sprite sprite-farupperleft">
+    <div class="sprite sprite-medium dad2 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-upperleft">
+    <div class="sprite sprite-medium dad1 sprite-flipped"></div>
+</div>
+<div class="scene-sprite sprite-center">
+    <div class="sprite sprite-medium waddles"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen's Dad</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Pippen</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Sled]]
+<<set $nextPassage = "Sled">>
+
+
+:: Worry {"position":"500,1175","size":"100,100"}
+<<set $bg = "cabin">>
+
+<<set $clickAdvance = true>>
+<<set $topText = "As they start heading towards the table, the whole house starts to shake violently. Objects start to fall off of shelves.">>
+<<set $leftText = "Don't worry, go into the other room with your mother and stay down.">>
+<<set $rightText = "Papa, what's happening?!">>
+
+<div class="scene-sprite sprite-left">
+    <div class="sprite sprite-large penny"></div>
+</div>
+<div class="scene-sprite sprite-centerleft">
+    <div class="sprite sprite-large pippen"></div>
+</div>
+<div class="scene-sprite sprite-centerright">
+    <div class="sprite sprite-large waddles"></div>
+</div>
+<div class="scene-sprite sprite-right">
+    <div class="sprite sprite-large slippy"></div>
+</div>
+
+<<if $topText>>
+<div class="gba-box gba-top">
+    <<print $topText>>
+</div>
+<</if>>
+
+<<if $leftText>>
+<div class="gba-box gba-left">
+    <span class="gba-name">Pippen</span>
+    <<print $leftText>>
+</div>
+<</if>>
+
+<<if $rightText>>
+<div class="gba-box gba-right">
+    <span class="gba-name">Waddles</span>
+    <<print $rightText>>
+</div>
+<</if>>
+[[Rumble]]
+<<set $nextPassage = "Rumble">>
+
 
 
 :: StoryScript [script]
 
-/* ===== SCALE SYSTEM ===== */
+/* =========================
+   GBA SCREEN CONFIGURATION
+========================= */
+
+const GAME_WIDTH = 320;
+const GAME_HEIGHT = 160;
+
+$(document).on(":storyready", function () {
+    if (!document.getElementById("game-container")) {
+        const game = document.createElement("div");
+        game.id = "game-container";
+
+        document.body.appendChild(game);
+
+        const story = document.getElementById("story");
+
+        if (story) {
+            game.appendChild(story);
+        }
+    }
+
+    scaleGame();
+});
+
+
+/* =========================
+   SCREEN SCALING
+========================= */
+
 function scaleGame() {
-    const baseWidth = 320;
-    const baseHeight = 160;
-
-    const scale = Math.min(
-        window.innerWidth / baseWidth,
-        window.innerHeight / baseHeight
-    );
-
     const game = document.getElementById("game-container");
     if (!game) return;
 
+    const scale = Math.min(
+        window.innerWidth / GAME_WIDTH,
+        window.innerHeight / GAME_HEIGHT
+    );
+
+    game.style.width = GAME_WIDTH + "px";
+    game.style.height = GAME_HEIGHT + "px";
+    game.style.transformOrigin = "top left";
     game.style.transform = `scale(${scale})`;
-    game.style.left = `${(window.innerWidth - baseWidth * scale) / 2}px`;
-    game.style.top = `${(window.innerHeight - baseHeight * scale) / 2}px`;
+
+    game.style.left =
+        (window.innerWidth - GAME_WIDTH * scale) / 2 + "px";
+
+    game.style.top =
+        (window.innerHeight - GAME_HEIGHT * scale) / 2 + "px";
 }
 
 window.addEventListener("resize", scaleGame);
 window.addEventListener("load", scaleGame);
 
 
-/* ===== BACKGROUND PLACEHOLDERS ===== */
+/* =========================
+   BACKGROUND SYSTEM
+========================= */
+
 const backgrounds = {
-    cabin: "",
-    livingRoom: "",
-    villageSquare1: "",
-    villageSquare2: "",
-  	frozenLake1: "",
-  	frozenLake2: ""
+    cabin: "https://jmdietz12.github.io/emperors-tundra-cutscene/images/cabin.png",
+    livingRoom: "https://jmdietz12.github.io/emperors-tundra-cutscene/images/livingRoom.png",
+    villageSquare1: "https://jmdietz12.github.io/emperors-tundra-cutscene/images/villageSquare1.png",
+    villageSquare2: "https://jmdietz12.github.io/emperors-tundra-cutscene/images/villageSquare2.png",
+    frozenLake1: "https://jmdietz12.github.io/emperors-tundra-cutscene/images/frozenLake1.png",
+    frozenLake2: "https://jmdietz12.github.io/emperors-tundra-cutscene/images/frozenLake2.png",
+  frozenLake3: "https://jmdietz12.github.io/emperors-tundra-cutscene/images/frozenLake3.png"
 };
 
-$(document).on(':passagerender', function () {
-    const bg = State.variables.bg || "default";
+function updateBackground() {
     const game = document.getElementById("game-container");
-
     if (!game) return;
+
+    const bg = State.variables.bg || "default";
 
     game.style.backgroundImage = backgrounds[bg]
-        ? `url('${backgrounds[bg]}')`
+        ? `url("${backgrounds[bg]}")`
         : "none";
+}
+
+
+/* =========================
+   PASSAGE DISPLAY
+========================= */
+
+$(document).on(":storyready", function () {
+    scaleGame();
 });
 
-// ===== CHARACTER SPRITES =====
-const characterSprites = {
-    protagonist: {
-        forward: "character_forward.png",
-        turned: "character_turned.png",
-        walking: "character_walking.png"
-    },
-
-    companion: {
-        forward: "companion_forward.png",
-        turned: "companion_turned.png"
-    }
-};
-
-// ===== CHARACTER POSITIONS =====
-const characterPositions = {
-    bedroom: {
-        protagonist: { bottom: 10, left: 60, scale: 1 },
-        companion: { bottom: 10, right: 60, scale: 1 }
-    },
-
-    kitchen: {
-        protagonist: { bottom: 10, left: 30, scale: 0.9 },
-        companion: { bottom: 10, right: 30, scale: 0.9 }
-    }
-};
-
-// ===== MULTIPLE CHARACTER SPRITES =====
-$(document).on(':storyready', function () {
-    const game = document.getElementById("game-container");
-
-    if (!document.getElementById("character-sprites")) {
-        game.insertAdjacentHTML(
-            "beforeend",
-            '<div id="character-sprites"></div>'
-        );
-    }
-});
-
-$(document).on(':passagedisplay', function () {
-
-    const scene = State.variables.scene;
-    const views = State.variables.characterViews || {};
-
-    const container = document.getElementById("character-sprites");
-    if (!container) return;
-
-    container.innerHTML = "";
-
-    const positions = characterPositions[scene] || {};
-
-    Object.entries(positions).forEach(([character, pos]) => {
-
-        const view = views[character] || "forward";
-        const src = characterSprites[character]?.[view];
-
-        if (!src) return;
-
-        const sprite = document.createElement("img");
-
-        sprite.src = src;
-        sprite.style.position = "absolute";
-        sprite.style.height = "auto";
-        sprite.style.width = "auto";
-        sprite.style.maxWidth = "none";
-        sprite.style.maxHeight = "none";
-
-        sprite.style.bottom = `${pos.bottom ?? 0}px`;
-
-        if (pos.left !== undefined)
-            sprite.style.left = `${pos.left}px`;
-
-        if (pos.right !== undefined)
-            sprite.style.right = `${pos.right}px`;
-
-        sprite.style.transform = `scale(${pos.scale ?? 1})`;
-        sprite.style.transformOrigin = "bottom center";
-
-        container.appendChild(sprite);
-    });
+$(document).on(":passagedisplay", function () {
+    updateBackground();
+    scaleGame();
 });
 
 
+/* =========================
+   CLICK TO ADVANCE
+========================= */
 
-/* ===== INITIALIZE GAME ===== */
-$(document).on(':storyready', function () {
-    const game = document.getElementById("game-container");
+$(document).on("click", "#game-container", function (event) {
 
-    if (!game) return;
+    // Don't advance when clicking a link or dialogue choice
+    if ($(event.target).closest("a, .gba-choice").length) {
+        return;
+    }
 
-    game.style.width = "320px";
-    game.style.height = "160px";
+    if (State.variables.clickAdvance && State.variables.nextPassage) {
+        Engine.play(State.variables.nextPassage);
+    }
 });
 
 
@@ -209,34 +2676,280 @@ html, body {
 }
 
 #game-container {
+    position: absolute;
     width: 320px;
     height: 160px;
-
-    position: absolute;
     transform-origin: top left;
-
-    background-color: black;
-    background-size: 320px 160px;
-    background-repeat: no-repeat;
-}
-
-/* Keep textbox inside the GBA canvas */
-#game-container .passage {
-    position: absolute;
-    box-sizing: border-box;
-    width: 100%;
-    bottom: 0;
-}
-
-#character-sprites {
-    position: absolute;
-    inset: 0;
-    width: 320px;
-    height: 160px;
-    pointer-events: none;
     overflow: hidden;
 }
 
-#character-sprites img {
+/* Keep textbox inside the GBA canvas */
+
+
+/* ===== GBA TEXTBOXES ===== */
+.gba-box {
     position: absolute;
+    box-sizing: border-box;
+    background: rgba(10, 12, 24, 0.65);
+    color: white;
+    border: 1px solid #c8d8ff;
+    padding: 1px 3px 3px 3px;
+    font-family: "Silkscreen";
+    font-size: 6px;
+    line-height: 1.3;
+    z-index: 10;
+    text-shadow: 1px 1px #222;
+    overflow-wrap: break-word;
+    height: auto;
+    overflow: hidden;
+}
+
+.gba-box > br:first-child {
+    display: none;
+}
+
+.gba-box > p:first-child {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.gba-box p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.gba-top {
+    top: 3px;
+    left: 3px;
+    width: 314px;
+    text-align: center;
+}
+
+.gba-left {
+    bottom: 3px;
+    left: 3px;
+    width: 145px;
+}
+
+.gba-right {
+    bottom: 3px;
+    right: 3px;
+    width: 145px;
+}
+
+.gba-name {
+    display: block;
+    color: #a8d8ff;
+    margin-bottom: 1px;
+}
+
+
+/* ===== FONT ===== */
+@font-face {
+    font-family: "Silkscreen";
+    src: url("https://jmdietz12.github.io/emperors-tundra-cutscene/font/slkscr.ttf");
+}
+
+#game-container {
+    position: absolute;
+    width: 320px;
+    height: 160px;
+    transform-origin: top left;
+
+    background-size: 320px 160px;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+.gba-choice {
+    cursor: pointer;
+    pointer-events: auto;
+}
+
+/* =========================
+   BASE SPRITE
+========================= */
+
+.sprite {
+    display: inline-block;
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+}
+
+
+/* =========================
+   SMALL SHEET: 112x16
+   Frames: 8x16
+========================= */
+
+.sprite-small {
+    width: 8px;
+    height: 16px;
+    background-image: url("https://jmdietz12.github.io/emperors-tundra-cutscene/images/penguinsSmall.png");
+    background-size: 112px 16px;
+}
+
+/* Small frames */
+.sprite-small.flip  { background-position:    0px 0; }
+.sprite-small.penny  { background-position:   -8px 0; }
+.sprite-small.pippen  { background-position:  -16px 0; }
+.sprite-small.picasso  { background-position:  -24px 0; }
+.sprite-small.slippy  { background-position:  -32px 0; }
+.sprite-small.waddles  { background-position:  -40px 0; }
+.sprite-small.dad1  { background-position:  -48px 0; }
+.sprite-small.dad2  { background-position:  -56px 0; }
+.sprite-small.villager1  { background-position:  -64px 0; }
+.sprite-small.villager2 { background-position:  -72px 0; }
+.sprite-small.villager3 { background-position:  -80px 0; }
+.sprite-small.villager4 { background-position:  -88px 0; }
+.sprite-small.youngpicasso { background-position:  -96px 0; }
+.sprite-small.villager6 { background-position: -104px 0; }
+
+
+/* =========================
+   MEDIUM SHEET: 224x32
+   Frames: 16x32
+========================= */
+
+.sprite-medium {
+    width: 16px;
+    height: 32px;
+    background-image: url("https://jmdietz12.github.io/emperors-tundra-cutscene/images/penguinsMedium.png");
+    background-size: 224px 32px;
+}
+
+/* Medium frames */
+.sprite-medium.flip  { background-position:    0px 0; }
+.sprite-medium.penny  { background-position:  -16px 0; }
+.sprite-medium.pippen  { background-position:  -32px 0; }
+.sprite-medium.picasso  { background-position:  -48px 0; }
+.sprite-medium.slippy  { background-position:  -64px 0; }
+.sprite-medium.waddles  { background-position:  -80px 0; }
+.sprite-medium.dad1  { background-position:  -96px 0; }
+.sprite-medium.dad2  { background-position: -112px 0; }
+.sprite-medium.villager1  { background-position: -128px 0; }
+.sprite-medium.villager2 { background-position: -144px 0; }
+.sprite-medium.villager3 { background-position: -160px 0; }
+.sprite-medium.villager4 { background-position: -176px 0; }
+.sprite-medium.youngpicasso { background-position: -192px 0; }
+.sprite-medium.villager6 { background-position: -208px 0; }
+
+
+/* =========================
+   LARGE SHEET: 448x64
+   Frames: 32x64
+========================= */
+
+.sprite-large {
+    width: 32px;
+    height: 64px;
+    background-image: url("https://jmdietz12.github.io/emperors-tundra-cutscene/images/penguinsLarge.png");
+    background-size: 448px 64px;
+}
+
+/* Large frames */
+.sprite-large.flip  { background-position:    0px 0; }
+.sprite-large.penny  { background-position:  -32px 0; }
+.sprite-large.pippen  { background-position:  -64px 0; }
+.sprite-large.picasso  { background-position:  -96px 0; }
+.sprite-large.slippy  { background-position: -128px 0; }
+.sprite-large.waddles  { background-position: -160px 0; }
+.sprite-large.dad1  { background-position: -192px 0; }
+.sprite-large.dad2  { background-position: -224px 0; }
+.sprite-large.villager1  { background-position: -256px 0; }
+.sprite-large.villager2 { background-position: -288px 0; }
+.sprite-large.villager3 { background-position: -320px 0; }
+.sprite-large.villager4 { background-position: -352px 0; }
+.sprite-large.youngpicasso { background-position: -384px 0; }
+.sprite-large.villager6 { background-position: -416px 0; }
+
+.scene-sprite {
+    position: absolute;
+    z-index: 2;
+}
+
+/* Positions */
+.sprite-left {
+    left: 40px;
+    bottom: 0;
+}
+.sprite-centerleft {
+    left: 100px;
+    bottom: 0;
+}
+
+.sprite-center {
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+}
+
+.sprite-centerright {
+    right: 100px;
+    bottom: 0;
+}
+
+.sprite-right {
+    right: 40px;
+    bottom: 0;
+}
+
+.sprite-farupperleft {
+    left: 24px;
+    bottom: 50px;
+}
+.sprite-upperleft {
+    left: 40px;
+    bottom: 50px;
+}
+.sprite-uppercenterleft {
+    left: 100px;
+    bottom: 50px;
+}
+
+.sprite-uppercenter {
+    left: 50%;
+    bottom: 50px;
+    transform: translateX(-50%);
+}
+
+.sprite-uppercenterright {
+    right: 100px;
+    bottom: 50px;
+}
+
+.sprite-upperright {
+    right: 40px;
+    bottom: 50px;
+}
+
+.sprite-middleleft {
+    left: 40px;
+    bottom: 25px;
+}
+.sprite-middlecenterleft {
+    left: 80px;
+    bottom: 25px;
+}
+
+.sprite-middlecenter {
+    left: 50%;
+    bottom: 25px;
+    transform: translateX(-50%);
+}
+
+.sprite-middlecenterright {
+    right: 80px;
+    bottom: 25px;
+}
+
+.sprite-middleright {
+    right: 40px;
+    bottom: 25px;
+}
+
+.sprite-flipped {
+    transform: scaleX(-1);
 }
